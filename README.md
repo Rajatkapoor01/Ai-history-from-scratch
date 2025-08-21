@@ -626,5 +626,3 @@ License / Attribution
 This README summarizes and links to primary papers/blogs. Please check the cited sources for exact methods, dates, and further details.
 
 Sources (selection)
-
-Turing (1950); Dartmouth (1956); Perceptron (1958); Minsky & Papert (1969); Backprop (1986); LSTM (1997); Deep Blue (1997); LeNet-5 (1998); DBNs (2006); AlexNet (2012); word2vec (2013); Seq2Seq & Attention (2014); GANs (2014); ResNet (2015); AlphaGo (2016); Transformers (2017); BERT (2018); GPT-2 (2019); GPT-3 (2020); RAG/DPR (2020); CLIP/DALL·E/AlphaFold2 (2021); Stable Diffusion, ChatGPT (2022); GPT-4, LLaMA, Function Calling, Assistants API, ReAct, AutoGPT, BabyAGI (2023); o1 reasoning line (2024); Agentic AI surveys (2023–2025).
